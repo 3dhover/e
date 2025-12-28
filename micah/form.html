@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <title>Forms</title>
+  <link rel="stylesheet" type="text/css" href="css/mywebstyle.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    main {
+      width: 90vw;
+      margin: 0.25vh 5vw;
+      text-align: left;
+      color: rgb(0, 0, 0);
+      padding-left: 3%;
+      padding-top: 3px;
+    }
+    label {
+      display: inline-block;
+      width: 20%;
+    }
+    .imp {
+      border-right-style: solid;
+      border-right-width: 5px;
+      border-right-color: rgba(255, 0, 0, 0.8);
+      border-radius: 0 5px 5px 0;
+    }
+    .sp-txt {
+      width: 65%;
+      margin-bottom: 0.5vh;
+    }
+    @media only screen and (max-width: 992px) {
+      label {
+        width: 80%;
+      }
+      .sp-txt,
+      textarea {
+        width: 98%;
+      }
+    }
+    @media only screen and ((min-width: 600px) and (max-width:992px)) {
+      main {
+        width: 70vw;
+        margin: 1% 2%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    Participant Registration Form
+  </header>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="list.html">List</a></li>
+      <a href="images.html"><li>Images</li></a>
+      <a href="media.html"><li>Media</li></a>
+      <a href="tables.html"><li>Tables</li></a>
+      <a href="form.html"><li>Register</li></a>
+        <a href="layout.html"><li>Layout</li></a>
+    </ul>
+  </nav>
+  <main>
+    <form action="" method="get">
+      <label for="sname">SURNAME:</label>
+      <input type="text" name="sname" id="sname" required placeholder="Enter your Surname(eg: Onyame)" " title="Type your Surname" class="sp-txt imp" ><br> 
+
+      <label for="fname">First Name:</label>
+      <input type="text" name="fname" id="fname" required placeholder="Enter your First name " class="sp-txt imp" title="Enter Your FIrst Name"><br>
+
+      <label for="onames">Other Names:</label>
+      <input type="text" name="onames" id="onames" placeholder="Enter your Other Name"class="sp-txt imp" title="Enter your Other Names"><br>
+
+      <label for="dob">Date Of Birth:</label>
+      <!-- min="2025-01-09" max="2025-02-01" use can use this to set the date range in which someone can select--> 
+      <input type="date" name="dob" id="dob" requiredclass="sp-txt" title="Select your Date of Birth"><br>
+
+      <fieldset>
+        <legend>Select you Gender</legend>
+        <input type="radio" name="gender" id="mgender" value="MALE" checked>
+        <label for="mgender">MALE</label><br>
+
+        <input type="radio" name="gender" id="fgender" value="FEMALE" >
+        <label for="fgender">FEMALE</label>
+      </fieldset>
+      
+      <fieldset>
+        <legend>Select All Favourite Games</legend>
+        <input type="checkbox" name="fgames" id="fball" value="FOOTBALL">
+        <label for="fball">FOOTBALL</label><br>
+
+        <input type="checkbox" name="fgames" id="vball" value="VOLLEYBALL">
+        <label for="vball">VOLLEYBALL</label><br>
+
+        <input type="checkbox" name="fgames" id="ltens" value="LAWN TENNIS">
+        <label for="ltens">LAWN TENNIS</label><br>
+
+        <input type="checkbox" name="fgames" id="ttens" value="TABLE TENNIS">
+        <label for="tttens">TABLE TENNIS</label>
+
+
+      </fieldset>
+
+      <label for="relg" >RELIGION</label>
+      <select name="relg" id="relg" class="sp-txt">
+        <option value="Christian">Christian</option>
+        <option value="Muslim">Muslim</option>
+        <option value="Budhist">Budhist</option>
+        <option value="Traditionalist">Traditionalist</option>
+      </select><br>
+      
+      <label for="wgt">WEIGHT(kg):</label>
+      <input type="number" name="wgt" id="wgt" min="0" step="0.05" required class="imp"><br>
+      <label for="hgt">HEIGHT:</label>
+      <input type="number" name="hgt" id="hgt" min="0.05" step="0.05" max="2.5"><br>
+      <label for="numSib">Number of Siblings</label>
+      <input type="number" name="numSib" id="numSib" step="1" min="0"><br>
+      <label for="mail">E- MAIL</label>
+      <input type="email" name="mail" id="mail" class="sp-txt imp" required><br>
+      <label for="phNum">Phone Number:</label>
+      <input type="tel" name="phNum" id="phNum" pattern="[0-9]{3}-[0-9]{7}"><br>
+      <label for="wsResults">WASSCE RESULT:</label>
+      <input type="file" name="wsResults" id="wsResults" accept=".pdf, .jpeg"><br>
+      <label for="scode">Secret Code</label>
+      <input type="password" name="scode" id="scode" class="imp"><br>
+      <label for="anyCom">Any Other Info:</label>
+      <textarea name="anyCom" id="anyCom" rows="10" cols="20" class="sp-txt"></textarea><br>
+      <button type="submit">REGISTER</button>
+      <input type="reset" name="clearFrom" id="clearForm" value="CLEAR FORM">
+      
+    </form>
+  </main>
+  <footer>
+    Developed by MIcah Roland Onyame &reg; &trade;
+  </footer>
+</body>
+</html>

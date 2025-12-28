@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Tables</title>
+  <link rel="stylesheet"  type="text/css" href="css/mywebstyle.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    main {
+      width: 90vw;
+      margin: 0.4vh 5vw;
+      background-color: cornsilk;
+      align-content: center;
+    }
+    @media only screen and ((min-width: 600px) and (max-width:992px)) {
+      main {
+        width: 70vw;
+        margin: 1% 2%;
+      }
+    }
+  </style>
+  
+</head>
+<body>
+  <header>
+    <h2>Working with Simple Tables</h2>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="list.html">List</a></li>
+      <a href="images.html"><li>Images</li></a>
+      <a href="media.html"
+        ><span><li>Media</li></span></a
+      >
+      <a href="tables.html"><li>Tables</li></a>
+      <a href="form.html"><li>Register</li></a>
+      <a href="layout.html"><li>Layout</li></a>
+    </ul>
+  </nav>
+ 
+  <main>
+  <table border="1" width="600px" height="300px">
+    <caption>
+      Table 1.1: Level 200 Sem 1 Course Structure
+    </caption>
+    <tr>
+      <th>Course Code</th>
+      <th>Course Title</th>
+      <th>Credit Hours</th>
+    </tr>
+    <tr>
+      <td>BCPC201</td>
+      <td>Information Systems</td>
+      <td align="right">3</td>
+    </tr>
+    <tr>
+      <td>BSIC201</td>
+      <td>Web Development</td>
+      <td align="right">3</td>
+    </tr>
+    <tr>
+      <td>BSIT201</td>
+      <td>Computer Hardware</td>
+      <td align="right">3</td>
+    </tr>
+  </table>
+
+
+
+  <table border="1" width="600px" height="400px">
+    <caption>Table 1.2: Working with Merged Cells</caption>
+    <tr align="center">
+      <td>A</td>
+      <td rowspan="2" colspan="3">B</td>
+      <td>C</td>
+      <td rowspan="2">D</td>
+    </tr>
+    <tr align="center">
+      <td rowspan="2">E</td>
+      <td>F</td>
+    </tr>
+    <tr align="center">
+      <td colspan="2">G</td>
+      <td colspan="2">h</td>
+      <td rowspan="3">M</td>
+    </tr>
+    <tr align="center">
+      <td colspan="2">I</td>
+      <td>J</td>
+      <td>K</td>
+      <td>L</td>
+    </tr>
+    <tr align="center">
+      <td>N</td>
+      <td>O</td>
+      <td>P</td>
+      <td colspan="2">Q</td>
+    </tr>
+  </table>
+</main>
+
+<footer>Created by Micah &reg; &trade;</footer>
+
+  
+</body>
+</html>
